@@ -10,10 +10,10 @@ az/azure-cli-2.0.49.msi:
   size: 41275392
   object_id: 709f4f77-aa77-4c35-6c05-a2c7304af1d8
   sha: f39a65c02a89e46f507004fdfe14729da4f03232
-bosh-cli/bosh-cli-7.11.3-windows-amd64.exe:
-  size: 74114048
-  object_id: 2d02f1f1-c2ef-41a3-5404-c6ecc5267fc3
-  sha: sha256:875a07b9e3f131280ae0b0f76a6f557f65278e651737de1d59a2584d43f2c0c9
+bosh-cli/bosh-cli-7.11.4-windows-amd64.exe:
+  size: 80552960
+  object_id: 0c4109a7-704f-4380-508e-b9d702e9ed97
+  sha: sha256:469114531f9c7ffbf2d63ba8767bfee3826def89f22789048843ee18fe4652be
 cmake/cmake-4.5.1-windows-x86_64.zip:
   size: 56581138
   object_id: 9aff73b9-23ee-4a55-76c9-57f2e7dde26c
