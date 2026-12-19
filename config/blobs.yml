@@ -14,10 +14,10 @@ bosh-cli/bosh-cli-7.11.4-windows-amd64.exe:
   size: 80552960
   object_id: 0c4109a7-704f-4380-508e-b9d702e9ed97
   sha: sha256:469114531f9c7ffbf2d63ba8767bfee3826def89f22789048843ee18fe4652be
-cmake/cmake-4.5.1-windows-x86_64.zip:
-  size: 56581138
-  object_id: 9aff73b9-23ee-4a55-76c9-57f2e7dde26c
-  sha: sha256:bfe6eadb245dc8213e0d3feea316b520cb2aae92f5667ffd76059ba6b05c430c
+cmake/cmake-4.5.2-windows-x86_64.zip:
+  size: 56586402
+  object_id: a69b91ad-dacb-4066-5e21-6858fcdae42c
+  sha: sha256:146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d
 docker/docker-27.3.1.zip:
   size: 39576554
   object_id: a00de791-43b1-4a87-63ab-ad77e3a86e0b
