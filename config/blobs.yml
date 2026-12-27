@@ -22,10 +22,10 @@ docker/docker-27.3.1.zip:
   size: 39576554
   object_id: a00de791-43b1-4a87-63ab-ad77e3a86e0b
   sha: sha256:f2b36fcee7fd6d0b8f7d04dcf5d415d2745b212f0847946034ad989bb99e0382
-ginkgo/ginkgo-v2.40.4.exe:
-  size: 1056976
-  object_id: f5833ff1-f3a4-4ecd-622a-b525e86a21af
-  sha: sha256:f85921dcd9513a75d472fec1bb30bbe6ffa863520f8b7632c3f8e396ca05b724
+ginkgo/ginkgo-v2.40.5.exe:
+  size: 1059010
+  object_id: b51b7cfc-5a24-40a1-6c0e-559fb2185d24
+  sha: sha256:61de2b5bd3131266640766bbd9d3bf6f15345676eb592111b4571b5227f2cd3b
 git/Git-2.54.0-64-bit.exe:
   size: 65175776
   object_id: 29d27140-434a-4237-78ac-020394f3ce96
